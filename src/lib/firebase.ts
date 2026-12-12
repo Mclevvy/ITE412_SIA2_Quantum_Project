@@ -5,7 +5,7 @@ import { getDatabase } from "firebase/database";
 import { getAnalytics, isSupported } from "firebase/analytics";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyB39fVBk55r5eo8WHvyjaQlhITH_wU7sGg",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "ferma-9eb60.firebaseapp.com",
   databaseURL: "https://ferma-9eb60-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "ferma-9eb60",
